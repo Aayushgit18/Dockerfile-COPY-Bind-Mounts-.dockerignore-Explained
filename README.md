@@ -1,0 +1,1 @@
+# Dockerfile-COPY-Bind-Mounts-.dockerignore-Explained
